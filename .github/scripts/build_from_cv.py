@@ -10,7 +10,9 @@ What it does
         <!--cv:begin NAME--> ... <!--cv:end NAME-->
      Everything outside the markers is left exactly as you wrote it.
   4. Points the "Download CV" links at the newest CV and updates its date.
-  5. Writes data/cv.json, a plain record of what was read.
+  5. Keeps a copy of the newest CV under a fixed name (CV_ALIAS below), for links that live
+     outside this site and should not break when the dated file name changes.
+  6. Writes data/cv.json, a plain record of what was read.
 
 If the CV cannot be read properly (a section vanished, or far fewer entries than
 last time) it stops with an error and changes nothing, so a bad read never
@@ -35,6 +37,11 @@ DATA_FILE = ROOT / "data" / "cv.json"
 # =============================================================================
 # SETTINGS: the things you might want to change
 # =============================================================================
+
+# A copy of the newest CV under a name that never changes, for links that live outside this site (a faculty
+# profile, an e-mail signature). The site itself links to the dated file. Set to "" to turn the copy off.
+# If you change this name, change it in .github/workflows/update-from-cv.yml too.
+CV_ALIAS = "CV_Phillips_Jarrett.pdf"
 
 # Link shown after the publication summary.
 SCHOLAR_URL = "https://scholar.google.ca/citations?user=2YE-Y4cAAAAJ&hl=en"
@@ -234,7 +241,8 @@ def cv_footer_date(pdf):
 
 
 def pick_cv():
-    cands = [p for p in ROOT.glob("*.pdf") if re.search(r"CV|curriculum|vitae", p.name, re.I)]
+    cands = [p for p in ROOT.glob("*.pdf")
+             if re.search(r"CV|curriculum|vitae", p.name, re.I) and p.name != CV_ALIAS]
     if not cands:
         fail("No CV found: put the PDF in the top folder of the repo with CV at the start of its name.")
 
@@ -244,6 +252,17 @@ def pick_cv():
             return (d[1], MONTHS.index(d[0].lower()) + 1, p.name)
         return (0, 0, p.name)
     return max(cands, key=key)
+
+
+def publish_alias(pdf):
+    """Make CV_ALIAS an exact copy of the CV just read. Rewritten only when its bytes differ."""
+    if not CV_ALIAS:
+        return
+    dest = ROOT / CV_ALIAS
+    data = pdf.read_bytes()
+    if not dest.exists() or dest.read_bytes() != data:
+        dest.write_bytes(data)
+        print(f"{CV_ALIAS} updated from {pdf.name}.")
 
 
 def check_compiled(rows):
@@ -1330,6 +1349,7 @@ def main():
     print("  " + ", ".join(f"{k} {v}" for k, v in n.items()))
     if dry:
         return
+    publish_alias(pdf)
     if new != page:
         INDEX.write_text(new, encoding="utf-8")
         print("index.html updated.")
