@@ -49,6 +49,8 @@ jobs:
       - name: Commit the changes
         run: |
           git add index.html data/cv.json wordcloud.png data/wordcloud-terms.json
+          # the fixed-name copy of the newest CV that build_from_cv.py keeps (CV_ALIAS in that script)
+          if [ -f CV_Phillips_Jarrett.pdf ]; then git add CV_Phillips_Jarrett.pdf; fi
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
