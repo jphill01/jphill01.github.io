@@ -50,7 +50,7 @@
    "date": "2023–Present",
    "lines": [
     "University of Guelph",
-    "GBADs Informatics Team",
+    "Global Burden of Animal Diseases (GBADs) Informatics Team",
     "Stacey Lab, School of Computer Science",
     "Supervisor: Dr. Deborah Stacey"
    ]
@@ -82,8 +82,8 @@
    "date": "2024",
    "institution": "University of Guelph",
    "amount": "$40,000 CAD",
-   "title": "A Modular Decision- and Policy-Making Tool for Global Livestock Disease Burden Assessment",
-   "role": "Co-applicant (*Application conceived and writen by me)"
+   "title": "A Modular Decision- and Policy-Making Tool for Global Livestock Disease Burden Assessment Principal Investigator: Dr. Deborah Stacey",
+   "role": "Co-applicant (*Application conceived and written by me)"
   },
   {
    "group": "Completed",
@@ -91,8 +91,8 @@
    "date": "2023",
    "institution": "University of Guelph",
    "amount": "$30,000 CAD",
-   "title": "Forecasting Seafood Fraud Occurrence in the Supply Chain Within Major Canadian Cities Using Bayesian Hierarchical Binary Logistic Time-Series Regression Modeling",
-   "role": "HQP (*Application conceived and writen by me)"
+   "title": "Forecasting Seafood Fraud Occurrence in the Supply Chain Within Major Canadian Cities Using Bayesian Hierarchical Binary Logistic Time-Series Regression Modeling Principal Investigator: Dr. Daniel Gillis",
+   "role": "HQP (*Application conceived and written by me)"
   },
   {
    "group": "Submitted",
@@ -109,7 +109,7 @@
    "date": "2026",
    "institution": "University of Guelph",
    "amount": "$2.5 million CAD",
-   "title": "AI-Driven Biodiversity Restoration: Scalable Solutions for Ecosystem Monitoring and Conservation",
+   "title": "AI-Driven Biodiversity Restoration: Scalable Solutions for Ecosystem Monitoring and Conservation Principal Investigator: Dr. Edward Sykes and Dr. Elif Acar",
    "role": "Collaborator"
   },
   {
@@ -118,7 +118,7 @@
    "date": "2026",
    "institution": "University of Guelph",
    "amount": "$1.65 million CAD",
-   "title": "AI-Driven Training of Next-Generation Conservation Scientists",
+   "title": "AI-Driven Training of Next-Generation Conservation Scientists Principal Investigator: Dr. Edward Sykes and Dr. Elif Acar",
    "role": "Collaborator"
   },
   {
@@ -127,7 +127,7 @@
    "date": "2026",
    "institution": "University of Guelph",
    "amount": "$20,000 CAD",
-   "title": "GBADs ModelBuilder as a Tool to Teach Livestock Population Dynamics and Disease Burden Risk Estimation",
+   "title": "GBADs ModelBuilder as a Tool to Teach Livestock Population Dynamics and Disease Burden Risk Estimation Principal Investigator: Dr. Deborah Stacey",
    "role": "Co-applicant"
   },
   {
