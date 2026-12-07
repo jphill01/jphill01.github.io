@@ -1,7 +1,7 @@
 {
  "sources": {
   "site": "index.html",
-  "cv": "CV_November_2026_-_Phillips__Jarrett.pdf"
+  "cv": "CV_December_2026_-_Phillips__Jarrett.pdf"
  },
  "terms": [
   {
@@ -85,11 +85,6 @@
    "n": 16
   },
   {
-   "label": "ecology",
-   "type": "topic",
-   "n": 15
-  },
-  {
    "label": "fishes",
    "type": "topic",
    "n": 15
@@ -101,6 +96,11 @@
   },
   {
    "label": "DNA sequences",
+   "type": "topic",
+   "n": 14
+  },
+  {
+   "label": "ecology",
    "type": "topic",
    "n": 14
   },

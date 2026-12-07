@@ -78,21 +78,21 @@
  "funding": [
   {
    "group": "Completed",
-   "name": "Canada First Research Excellence Fund (CFREF) Food From Thought Advancing Research Impact Fund (ARIF) – Livestock Innovation Grant",
+   "name": "Canada First Research Excellence Fund (CFREF) Food From Thought Advancing Research Impact Fund (ARIF) – Livestock Innovation Grant*",
    "date": "2024",
    "institution": "University of Guelph",
    "amount": "$40,000 CAD",
    "title": "A Modular Decision- and Policy-Making Tool for Global Livestock Disease Burden Assessment",
-   "role": "Co-applicant"
+   "role": "Co-applicant (*Application conceived and writen by me)"
   },
   {
    "group": "Completed",
-   "name": "Canada First Research Excellence Fund (CFREF) Food From Thought Advancing Research Impact (ARIF) Fund",
+   "name": "Canada First Research Excellence Fund (CFREF) Food From Thought Advancing Research Impact (ARIF) Fund*",
    "date": "2023",
    "institution": "University of Guelph",
    "amount": "$30,000 CAD",
    "title": "Forecasting Seafood Fraud Occurrence in the Supply Chain Within Major Canadian Cities Using Bayesian Hierarchical Binary Logistic Time-Series Regression Modeling",
-   "role": "HQP"
+   "role": "HQP (*Application conceived and writen by me)"
   },
   {
    "group": "Submitted",
@@ -594,22 +594,22 @@
    {
     "parent": "Journal Articles",
     "group": "Submitted or Under Revision",
+    "text": "Phillips, J.D., Hubert, N., and Hanner, R.H. A Bayesian-informed coalescent model of the DNA barcode gap. Targeted to Theoretical Population Biology."
+   },
+   {
+    "parent": "Journal Articles",
+    "group": "Submitted or Under Revision",
     "text": "*Toth, N., Antonie, L., Hanner, R.H., Gillis, D.J., and Phillips, J.D. Mining association rules for targeted spatiotemporal aquatic environmental DNA (eDNA) sampling. Submitted to Oikos."
    },
    {
     "parent": "Journal Articles",
     "group": "To Be Submitted",
-    "text": "Phillips, J.D., Hubert, N., and Hanner, R.H. A Bayesian-informed coalescent model of the DNA barcode gap. Targeted to Evolution."
+    "text": "Diao, J., Elliott, T.A., Phillips, J.D., You, J., *Toth, N., and Adamowicz, S.J. Benchmarking imputation methods for insect trait data across missingness mechanisms and trait types. Targeted to Methods in Ecology and Evolution."
    },
    {
     "parent": "Journal Articles",
     "group": "In Preparation (Selected)",
     "text": "*Cui, R.C., Yodzis, M.P., and Phillips, J.D. The influence of wholesaler fraud and consumer perception on IUU fishing in a model of the seafood supply chain. Targeted to Proceedings of the National Academy of Sciences."
-   },
-   {
-    "parent": "Journal Articles",
-    "group": "In Preparation (Selected)",
-    "text": "Diao, J., Elliott, T.A., Phillips, J.D., You, J., and Adamowicz, S.J. Benchmarking imputation methods for insect trait data across missingness mechanisms and trait types. Targeted to Methods in Ecology and Evolution."
    },
    {
     "parent": "Journal Articles",
