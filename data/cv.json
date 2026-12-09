@@ -123,6 +123,15 @@
   },
   {
    "group": "To be Submitted",
+   "name": "CFI John R. Evans Leaders Fund",
+   "date": "2026",
+   "institution": "University of Guelph",
+   "amount": "$1TBD CAD",
+   "title": "NEXTGEN-Conservation: AI-Enabled Infrastructure for Evaluating Habitat and Wildlife Recovery Principal Investigator: Dr. Edward Sykes and Dr. Elif Acar",
+   "role": "Collaborator"
+  },
+  {
+   "group": "To be Submitted",
    "name": "Advancing Research Impact Fund: “Quick Wins” Knowledge Mobilization Fund",
    "date": "2026",
    "institution": "University of Guelph",
@@ -594,6 +603,11 @@
    {
     "parent": "Journal Articles",
     "group": "Submitted or Under Revision",
+    "text": "Diao, J., Elliott, T.A., Phillips, J.D., You, J., *Toth, N., and Adamowicz, S.J. Benchmarking imputation methods for insect trait data across missingness mechanisms and trait types. Targeted to Methods in Ecology and Evolution."
+   },
+   {
+    "parent": "Journal Articles",
+    "group": "Submitted or Under Revision",
     "text": "Phillips, J.D., Hubert, N., and Hanner, R.H. A Bayesian-informed coalescent model of the DNA barcode gap. Targeted to Theoretical Population Biology."
    },
    {
@@ -604,7 +618,7 @@
    {
     "parent": "Journal Articles",
     "group": "To Be Submitted",
-    "text": "Diao, J., Elliott, T.A., Phillips, J.D., You, J., *Toth, N., and Adamowicz, S.J. Benchmarking imputation methods for insect trait data across missingness mechanisms and trait types. Targeted to Methods in Ecology and Evolution."
+    "text": "*Toth, N., Antonie, L., Hanner, R.H., Gillis, D.J., and Phillips, J.D. RulesTools: An R package for association rule mining to inform targeted aquatic environmental DNA sampling. Targeted to Ecological Applications."
    },
    {
     "parent": "Journal Articles",
@@ -724,12 +738,12 @@
  "counts": {
   "appointments": 5,
   "education": 3,
-  "funding": 12,
+  "funding": 13,
   "supervision": 20,
   "teaching": 3,
   "service": 6,
   "talks": 16,
-  "publications": 25,
+  "publications": 26,
   "outreach": 16,
   "volunteer": 3,
   "peer_review_journals": 9

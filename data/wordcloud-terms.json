@@ -7,7 +7,7 @@
   {
    "label": "sampling",
    "type": "topic",
-   "n": 59
+   "n": 61
   },
   {
    "label": "seafood fraud",
@@ -27,7 +27,12 @@
   {
    "label": "eDNA",
    "type": "topic",
-   "n": 42
+   "n": 44
+  },
+  {
+   "label": "association rules",
+   "type": "topic",
+   "n": 33
   },
   {
    "label": "species",
@@ -40,19 +45,14 @@
    "n": 32
   },
   {
-   "label": "association rules",
-   "type": "topic",
+   "label": "R",
+   "type": "tool",
    "n": 31
   },
   {
    "label": "statistics",
    "type": "topic",
    "n": 31
-  },
-  {
-   "label": "R",
-   "type": "tool",
-   "n": 29
   },
   {
    "label": "genetic diversity",
@@ -85,6 +85,11 @@
    "n": 16
   },
   {
+   "label": "ecology",
+   "type": "topic",
+   "n": 16
+  },
+  {
    "label": "fishes",
    "type": "topic",
    "n": 15
@@ -96,11 +101,6 @@
   },
   {
    "label": "DNA sequences",
-   "type": "topic",
-   "n": 14
-  },
-  {
-   "label": "ecology",
    "type": "topic",
    "n": 14
   },
@@ -205,6 +205,11 @@
    "n": 6
   },
   {
+   "label": "RulesTools",
+   "type": "tool",
+   "n": 6
+  },
+  {
    "label": "sequencing errors",
    "type": "topic",
    "n": 6
@@ -230,6 +235,16 @@
    "n": 5
   },
   {
+   "label": "artificial intelligence",
+   "type": "topic",
+   "n": 4
+  },
+  {
+   "label": "conservation",
+   "type": "topic",
+   "n": 4
+  },
+  {
    "label": "data science",
    "type": "topic",
    "n": 4
@@ -245,27 +260,12 @@
    "n": 4
   },
   {
-   "label": "RulesTools",
-   "type": "tool",
-   "n": 4
-  },
-  {
    "label": "time series",
    "type": "topic",
    "n": 4
   },
   {
-   "label": "artificial intelligence",
-   "type": "topic",
-   "n": 3
-  },
-  {
    "label": "bootstrap",
-   "type": "topic",
-   "n": 3
-  },
-  {
-   "label": "conservation",
    "type": "topic",
    "n": 3
   },
