@@ -99,7 +99,7 @@
    "name": "NSERC Discovery Grant",
    "date": "2026",
    "institution": "University of Guelph",
-   "amount": "Amount $TBD CAD",
+   "amount": "$TBD CAD",
    "title": "Computational Statistical Methods for Specimen Sampling Sufficiency and Species Genetic Diversity Assessment",
    "role": "Principal Investigator"
   },
@@ -126,7 +126,7 @@
    "name": "CFI John R. Evans Leaders Fund",
    "date": "2026",
    "institution": "University of Guelph",
-   "amount": "$1TBD CAD",
+   "amount": "$TBD CAD",
    "title": "NEXTGEN-Conservation: AI-Enabled Infrastructure for Evaluating Habitat and Wildlife Recovery Principal Investigator: Dr. Edward Sykes and Dr. Elif Acar",
    "role": "Collaborator"
   },
@@ -538,7 +538,7 @@
   }
  ],
  "refereed": {
-  "record": "Publication record: 9 peer-reviewed journal articles (7 first-author, 2 co-author) and 2 book chapters (1 first-author, 1 co-author), plus 3 first-author manuscripts in preprint or to be submitted. Senior (last) author on 2 student-led manuscripts",
+  "record": "Publication record: 9 peer-reviewed journal articles (7 first-author, 2 co-author) and 2 book chapters (1 first-author, 1 co-author), plus 2 first-author manuscripts in preprint or submitted. Senior (last) author on 4 student-led manuscripts (3 journal articles and 1 book chapter) in preprint, submitted, to be submitted, or in preparation.",
   "entries": [
    {
     "parent": "Journal Articles",
