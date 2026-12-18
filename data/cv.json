@@ -332,6 +332,17 @@
  },
  "teaching": [
   {
+   "title": "Course Instructor",
+   "date": "2027",
+   "institution": "University of Guelph",
+   "courses": [
+    {
+     "text": "BIOL*3060 – Populations, Communities, and Ecosystems",
+     "date": ""
+    }
+   ]
+  },
+  {
    "title": "Guest Lecturer",
    "date": "2026",
    "institution": "University of Guelph",
@@ -740,7 +751,7 @@
   "education": 3,
   "funding": 13,
   "supervision": 20,
-  "teaching": 3,
+  "teaching": 4,
   "service": 6,
   "talks": 16,
   "publications": 26,
